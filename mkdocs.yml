@@ -58,6 +58,9 @@ nav:
   - Evaluation:
       - Evaluation methods: evaluation/methods.md
       - Benchmarks: evaluation/benchmarks.md
+  - Coding:
+      - CursorBench: coding/cursorbench.md
+      - SystemVerilog: coding/systemverilog.md
   - Security:
       - Agent security: security/security.md
   - Research:
