@@ -10,6 +10,7 @@ Start with [LLM agents](fundamentals/agents.md), then explore architectures, orc
 | Implementation | [OpenAI Agents SDK](frameworks/openai-agents.md) |
 | Integration | [MCP](protocols/mcp.md) |
 | Quality | [Evaluation methods](evaluation/methods.md) |
+| Coding | [CursorBench](coding/cursorbench.md), [SystemVerilog](coding/systemverilog.md) |
 | Trust | [Agent security](security/security.md) |
 | Literature | [Reading list](research/reading-list.md) |
 
