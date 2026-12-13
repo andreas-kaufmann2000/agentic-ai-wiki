@@ -1,0 +1,65 @@
+site_name: Agentic AI Wiki
+site_description: A research knowledge base on LLM agents, architectures, evaluation and engineering.
+site_url: https://andreas-kaufmann2000.github.io/agentic-ai-wiki/
+repo_url: https://github.com/andreas-kaufmann2000/agentic-ai-wiki
+repo_name: andreas-kaufmann2000/agentic-ai-wiki
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Fundamentals:
+      - LLM agents: fundamentals/agents.md
+      - Tools and context: fundamentals/tools-context.md
+  - Architectures:
+      - ReAct: architectures/react.md
+      - Reflection: architectures/reflection.md
+      - Planning and execution: architectures/planning.md
+      - Multi-agent systems: architectures/multi-agent.md
+  - Frameworks:
+      - OpenAI Agents SDK: frameworks/openai-agents.md
+      - LangGraph: frameworks/langgraph.md
+  - Protocols:
+      - MCP: protocols/mcp.md
+      - Agent Skills: protocols/skills.md
+  - Memory:
+      - Memory and RAG: memory/memory-rag.md
+  - Evaluation:
+      - Evaluation methods: evaluation/methods.md
+      - Benchmarks: evaluation/benchmarks.md
+  - Security:
+      - Agent security: security/security.md
+  - Research:
+      - Reading list: research/reading-list.md
+      - Open questions: research/questions.md
