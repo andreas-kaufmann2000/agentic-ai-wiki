@@ -61,6 +61,7 @@ nav:
   - Coding:
       - CursorBench: coding/cursorbench.md
       - SystemVerilog: coding/systemverilog.md
+      - Regression failure analysis: coding/regression-analysis.md
   - Security:
       - Agent security: security/security.md
   - Research:
