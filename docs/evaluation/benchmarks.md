@@ -11,6 +11,8 @@ The original SWE-bench dataset described 2,294 software issues from 12 Python pr
 
 For every reported score, record model snapshot, benchmark version, agent harness, tool access, budget, date and source. Avoid treating vendor-reported results as independently reproduced.
 
+[Regression failure analysis](../coding/regression-analysis.md) compares exact fault localization with test-based repair on historical software and hardware defects.
+
 See [Evaluation methods](methods.md).
 
 ## Coding benchmarks

@@ -18,6 +18,8 @@ Hardware-specific simulation-based evaluation is more relevant. On Mercor's 517-
 
 Evaluate models on representative local tasks under identical tool and budget constraints. For RTL, use lint, simulation, assertions and synthesis as appropriate. SystemVerilog verification tasks (UVM and SVA) warrant separate evaluation.
 
+For simulation failures and assertion counterexamples, see [Regression failure analysis](regression-analysis.md#hardware-verification).
+
 See [CursorBench](cursorbench.md) for general coding-agent cost comparisons and [Evaluation methods](../evaluation/methods.md) for evaluation methodology.
 
 ## References and further reading
