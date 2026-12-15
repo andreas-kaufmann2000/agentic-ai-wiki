@@ -81,6 +81,8 @@ Miles manages training, SGLang serves inference and Harbor manages agent environ
 
 ## HWE-Bench v1.1 results
 
+See [HWE-Bench](hwe-bench.md) for the evaluation protocol, changes to hidden tests and the original study’s failure analysis.
+
 The evaluation comprises 417 historical repair tasks from six repositories. SFT, RL and evaluation repositories are mutually disjoint. The base, SFT and RL variants use OpenCode 1.18.22, a 256K context window, up to 64K output tokens per turn and a six-hour wall-clock limit per task. SFT and RL are three-run means; the base result is not a three-run mean.
 
 | Model | Resolved tasks | Resolve rate |

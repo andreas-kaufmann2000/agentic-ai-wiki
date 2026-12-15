@@ -19,6 +19,7 @@ See [Evaluation methods](methods.md).
 
 - [CursorBench](../coding/cursorbench.md) — repository-level coding-agent evaluation, cost comparisons and Python/C++ model selection.
 - [SystemVerilog](../coding/systemverilog.md) — hardware-specific benchmark results and RTL verification.
+- [HWE-Bench](../coding/hwe-bench.md) — historical hardware repairs, simulation tests and failure analysis.
 
 ## References and further reading
 

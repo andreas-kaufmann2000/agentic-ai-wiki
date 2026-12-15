@@ -39,6 +39,8 @@ A simulation mismatch may originate in the design under test, stimulus, referenc
 | [RTLDetective, Javidnia et al. (23 November 2026)](https://arxiv.org/abs/2611.31709) | A localizer probes predicted intermediate values in simulation using waveform evidence and signal dependencies. A second agent proposes RTL edits. | The authors report **86.1% fixes on MEIC**. The abstract does not establish a comparable model and retry budget. This result cannot rank the method against FVDebug. |
 | [HWE-Bench (April 2026)](https://arxiv.org/abs/2604.14709) | The paper evaluates historical bug reports from six Verilog/SystemVerilog and Chisel projects with containerized simulation. | GPT-5.4 xhigh with Codex CLI resolved **295/417 (70.7%)** under a six-hour, 500-iteration cap per task. The aggregate spans languages and measures repair. It gives no SystemVerilog-only RCA rate. |
 
+The [proposed HWE-Bench RCA experiment](hwe-bench.md#proposed-regression-rca-experiment) records the diagnosis before any edits and tests its predictions through replay.
+
 ### Domain-specific agent post-training
 
 [OriGent (November 2026)](origent.md) automatically constructs executable environments from historical hardware pull requests and post-trains a compact MoE model on teacher trajectories and test-based RL. It reports 74.2% repair success on HWE-Bench v1.1 versus 40.8% for the base model. The pipeline suggests a possible approach to training agents on historical regression evidence, but the reported reward verifies repair, not diagnosis. RCA training would need separately validated localization and explanations.

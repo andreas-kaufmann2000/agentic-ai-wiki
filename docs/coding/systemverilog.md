@@ -16,7 +16,7 @@ Hardware-specific simulation-based evaluation is more relevant. On Mercor's 517-
 
 ### HWE-Bench v1.1 and specialized agents
 
-[OriGent](origent.md) demonstrates post-training for repository-level hardware repair, improving Qwen3.6-35B-A3B from 40.8% to 74.2% on 417 tasks through supervised tool-use trajectories and online reinforcement learning. HWE-Bench spans several hardware projects and languages; its results are not directly comparable with CVDP or SystemVerilog-only evaluations. The article documents the results, harness and training methodology (December 2026).
+[OriGent](origent.md) demonstrates post-training for repository-level hardware repair, improving Qwen3.6-35B-A3B from 40.8% to 74.2% on 417 tasks through supervised tool-use trajectories and online reinforcement learning. [HWE-Bench](hwe-bench.md) spans several hardware projects and languages; its results are not directly comparable with CVDP or SystemVerilog-only evaluations. The article documents the results, harness and training methodology (December 2026).
 
 ## Validation and model selection
 
