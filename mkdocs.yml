@@ -61,6 +61,7 @@ nav:
   - Coding:
       - CursorBench: coding/cursorbench.md
       - SystemVerilog: coding/systemverilog.md
+      - HWE-Bench: coding/hwe-bench.md
       - OriGent: coding/origent.md
       - Regression failure analysis: coding/regression-analysis.md
   - Security:
