@@ -39,6 +39,10 @@ A simulation mismatch may originate in the design under test, stimulus, referenc
 | [RTLDetective, Javidnia et al. (23 November 2026)](https://arxiv.org/abs/2611.31709) | A localizer probes predicted intermediate values in simulation using waveform evidence and signal dependencies. A second agent proposes RTL edits. | The authors report **86.1% fixes on MEIC**. The abstract does not establish a comparable model and retry budget. This result cannot rank the method against FVDebug. |
 | [HWE-Bench (April 2026)](https://arxiv.org/abs/2604.14709) | The paper evaluates historical bug reports from six Verilog/SystemVerilog and Chisel projects with containerized simulation. | GPT-5.4 xhigh with Codex CLI resolved **295/417 (70.7%)** under a six-hour, 500-iteration cap per task. The aggregate spans languages and measures repair. It gives no SystemVerilog-only RCA rate. |
 
+### Domain-specific agent post-training
+
+[OriGent (November 2026)](origent.md) automatically constructs executable environments from historical hardware pull requests and post-trains a compact MoE model on teacher trajectories and test-based RL. It reports 74.2% repair success on HWE-Bench v1.1 versus 40.8% for the base model. The pipeline suggests a possible approach to training agents on historical regression evidence, but the reported reward verifies repair, not diagnosis. RCA training would need separately validated localization and explanations.
+
 ### VHDL evidence and gaps
 
 [VHDLSuite (11 June 2026)](https://arxiv.org/abs/2606.13735) evaluates specification-to-VHDL generation against simulation testbenches on over 200 problems. [VGEN](https://github.com/ASU-VGEN/vgen) includes an agent that reads Questa vcom errors, edits source and recompiles. [Wotawa's VHDLDIAG](https://citeseerx.ist.psu.edu/document?doi=fa8bde2d978798a8ca282ffece906e3b4115f7bb&repid=rep1&type=pdf) provides a classical model-based approach to fault localization.
