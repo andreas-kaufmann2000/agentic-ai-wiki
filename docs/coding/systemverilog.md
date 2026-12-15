@@ -14,6 +14,10 @@ Hardware-specific simulation-based evaluation is more relevant. On Mercor's 517-
 | Claude Fable 5.1 Max | 62.6% |
 | Claude Fable 5.1 High | 61.2% |
 
+### HWE-Bench v1.1 and specialized agents
+
+[OriGent](origent.md) demonstrates post-training for repository-level hardware repair, improving Qwen3.6-35B-A3B from 40.8% to 74.2% on 417 tasks through supervised tool-use trajectories and online reinforcement learning. HWE-Bench spans several hardware projects and languages; its results are not directly comparable with CVDP or SystemVerilog-only evaluations. The article documents the results, harness and training methodology (December 2026).
+
 ## Validation and model selection
 
 Evaluate models on representative local tasks under identical tool and budget constraints. For RTL, use lint, simulation, assertions and synthesis as appropriate. SystemVerilog verification tasks (UVM and SVA) warrant separate evaluation.
